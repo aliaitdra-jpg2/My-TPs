@@ -1,8 +1,5 @@
 #les listes:
 
-from re import A
-
-
 patient_A = [36.8, 37.2, 37.0, 36.9] 
 patient_B = [37.1, 38.0, 37.5, 37.3] 
 
@@ -22,6 +19,3 @@ for i in P:
 P.sort()
 patients=P.copy()
 print(patients)
-
-
-
