@@ -14,4 +14,4 @@ for i in range(1, int(N)):
     for j in str(i):
         S+=int(j)**3
     if S==i:
-        print(S, end="\t")
+        print(S, end="\t")   

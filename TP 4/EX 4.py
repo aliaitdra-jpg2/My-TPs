@@ -19,5 +19,3 @@ while len(motif) < len(chaine):
                
     print("Recherche terminée.")
     break
-
- 

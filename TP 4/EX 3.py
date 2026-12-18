@@ -11,7 +11,6 @@ while i<len(CH):
             N+=1
     E+=CH[i]+str(N)
     i=(i+N)
-        
 print(E)   
 
 

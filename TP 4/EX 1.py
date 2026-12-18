@@ -18,4 +18,3 @@ for j in range(2, N):
             NP+=k
     if NP==j:
         print(j, end=" ; ")       
-            
